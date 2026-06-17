@@ -1,8 +1,9 @@
 import React from "react";
 import { compose, pipe } from "lodash/fp";
 import Counter from "./app/feature/counter/Counter";
-import PostItem from "./app/feature/posts/PostList";
+
 import AddPostForm from "./app/feature/posts/AddPostForm";
+import PostList from "./app/feature/posts/PostList";
 
 const App = () => {
   // const input = "    Subscribe     ";
@@ -47,7 +48,7 @@ const App = () => {
     <div>
       {/* <Counter /> */}
       <AddPostForm />
-      <PostItem />
+      <PostList />
     </div>
   );
 };
